@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Empleados Firebase</string>
+    <string name="title_add_edit">Empleado</string>
+    <string name="hint_nombre">Nombre</string>
+    <string name="hint_apellido">Apellido</string>
+    <string name="hint_puesto">Puesto</string>
+    <string name="hint_departamento">Departamento</string>
+    <string name="hint_correo">Correo electrónico</string>
+    <string name="hint_telefono">Teléfono</string>
+    <string name="hint_salario">Salario</string>
+    <string name="hint_fecha_ingreso">Fecha de ingreso (dd/mm/aaaa)</string>
+    <string name="btn_guardar">Guardar</string>
+    <string name="btn_cancelar">Cancelar</string>
+    <string name="btn_eliminar">Eliminar</string>
+    <string name="msg_guardado">Empleado guardado correctamente</string>
+    <string name="msg_actualizado">Empleado actualizado correctamente</string>
+    <string name="msg_eliminado">Empleado eliminado correctamente</string>
+    <string name="msg_error">Error de conexión o datos inválidos</string>
+    <string name="msg_campos_obligatorios">Todos los campos son obligatorios</string>
+    <string name="msg_confirmar_eliminar">¿Desea eliminar este empleado?</string>
+    <string name="si">Sí</string>
+    <string name="no">No</string>
+    <string name="buscar">Buscar por nombre o departamento</string>
+    <string name="nuevo_empleado">Nuevo empleado</string>
+</resources>
